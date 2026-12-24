@@ -1,3 +1,4 @@
+/* Icons: Lucide (lucide.dev), ISC licence */
 @font-face{font-family:'Readex Pro';font-weight:200 700;font-display:swap;src:url(readex-pro-arabic-wght-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}
 @font-face{font-family:'Readex Pro';font-weight:200 700;font-display:swap;src:url(readex-pro-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2013-2014,U+2212}
 :root{--navy:#101d36;--navy2:#1b2c4d;--or:#f45206;--or2:#d94400;--peach:#fdf4ee;--ink:#14203a;--soft:#5b6478;--line:#ebe6e2;--sh:0 10px 34px rgba(16,29,54,.09);--g:max(22px,calc((100vw - 1380px)/2));--e:cubic-bezier(.2,.8,.2,1)}

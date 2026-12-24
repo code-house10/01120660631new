@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /_old/
+
+Sitemap: https://inagz-movers.online/sitemap.xml
